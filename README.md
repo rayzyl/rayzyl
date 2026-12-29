@@ -17,5 +17,5 @@
 
 ## 📊 GitHub 统计
 
-![rayzyl's GitHub stats](https://github-readme-stats.vercel.app/api?username=rayzyl&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rayzyl&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=rayzyl&theme=tokyonight&hide_border=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rayzyl&theme=tokyonight)
